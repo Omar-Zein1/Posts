@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+
+    text-decoration: none;
+    list-style: none;
+
+    border: none;
+    outline: none;
+
+    position: relative;
+    scrollbar-width: none;
+}
+body{
+    max-width: 100svw;
+    min-height: 100svh;
+    font-family: "Tektur", sans-serif;
+    background-image: linear-gradient(to left top,rgb(255, 0, 255),black);
+}
+.search{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+.Search-input{
+    width: 70%;
+    border-radius:10px;
+    padding: 15px 20px;
+    transition: 0.5s;
+}
+.Search-input:focus{
+    box-shadow: 0 0 20px purple;
+}
+section{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    padding: 10px 5%;
+    gap: 20px;
+}
+.posts{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.post{
+    background-color: rgba(255, 255, 255, 0.39);
+    padding: 20px 10px;
+    border-radius:10px ;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.tags{
+    display: flex;
+    justify-content: start;
+    align-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+.tags span{
+    background-color: rgba(0, 0, 0, 0.358);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+.reacts{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    border-top: 1px solid black;
+}
+.view{
+    color: rgb(0, 0, 147);
+}
+.like{
+    color: rgb(155, 0, 0);
+}
+.cat{
+    display: flex;
+    flex-wrap: wrap;  
+    justify-content: start;
+    align-items: start;  
+    gap: 10px;
+    align-content: start;
+}
+.tag{
+    background-color: rgba(255, 255, 255, 0.358);
+    color: rgb(0, 0, 0);
+    padding: 5px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.tag:hover{
+    box-shadow: 0 0 20px purple;
+    color: white;
+    transform: scale(1.05);
+}
+@media (max-width:768px){
+    .cat span{
+        font-size: 10px;
+        padding: 5px 8px;
+    }
+}
+@media (max-width:600px){
+    .cat{
+        display: none;
+    }
+    section{
+        display: block;
+    }
+    .post h2{
+        font-size: 22px;
+    }
+}
